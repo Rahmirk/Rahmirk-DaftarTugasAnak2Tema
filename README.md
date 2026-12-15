@@ -17,12 +17,13 @@ Aplikasi pencatat daftar tugas (*To-Do List*) berbasis **React Native & Expo** y
 ## 📌 Daftar Isi
 
 1. [Tujuan Dibuatnya Aplikasi](#-tujuan-dibuatnya-aplikasi)
-2. [Pratinjau Tema & Gambar Ilustrasi](#-pratinjau-tema--gambar-ilustrasi)
-3. [Fungsi dan Cara Penggunaan Fitur](#-fungsi-dan-cara-penggunaan-fitur)
-4. [Alur Kerja Aplikasi](#-alur-kerja-aplikasi)
-5. [Struktur Proyek](#-struktur-proyek)
-6. [Teknologi & Dependensi](#-teknologi--dependensi)
-7. [Cara Menjalankan Aplikasi](#-cara-menjalankan-aplikasi)
+2. [Tampilan Menu Aplikasi](#-tampilan-menu-aplikasi)
+3. [Pratinjau Tema & Gambar Ilustrasi](#-pratinjau-tema--gambar-ilustrasi)
+4. [Fungsi dan Cara Penggunaan Fitur](#-fungsi-dan-cara-penggunaan-fitur)
+5. [Alur Kerja Aplikasi](#-alur-kerja-aplikasi)
+6. [Struktur Proyek](#-struktur-proyek)
+7. [Teknologi & Dependensi](#-teknologi--dependensi)
+8. [Cara Menjalankan Aplikasi](#-cara-menjalankan-aplikasi)
 
 ---
 
@@ -36,6 +37,29 @@ Aplikasi ini dibuat dengan tiga tujuan utama:
    Anak-anak atau pengguna dapat memilih suasana tampilan sesuai selera melalui dua tema kontras — tema **Astronot Futuristik** bagi penyuka luar angkasa dan tema **Fairy Anime Ceria** bernuansa pink, hijau, putih, dan ungu.
 3. **Pembelajaran & implementasi aplikasi mobile *offline-first***
    Menjadi proyek nyata penggunaan **React Native (Expo)** dengan fitur CRUD (*Create, Read, Update, Delete*), konfirmasi dialog native (`Alert.alert`), pemisahan konfigurasi tema (`themes.js`), dan penyimpanan data lokal permanen menggunakan `AsyncStorage`.
+
+---
+
+## 📱 Tampilan Menu Aplikasi
+
+Berikut adalah tangkapan layar **tampilan menu utama** aplikasi saat dijalankan langsung pada perangkat mobile dalam kedua mode tema:
+
+<div align="center">
+
+| 🚀 Tampilan Menu Dark Mode (Astronot Futuristik) | 🧚 Tampilan Menu Light Mode (Fairy Anime Ceria) |
+| :---: | :---: |
+| <img src="docs/menu-astronot.jpg" width="260" alt="Tampilan Menu Dark Mode Astronot Futuristik" /> | <img src="docs/menu-fairy.jpg" width="260" alt="Tampilan Menu Light Mode Fairy Anime Ceria" /> |
+
+</div>
+
+### Keterangan Bagian Tampilan Menu
+
+1. **Pengalih Mode Tema (Pojok Kanan Atas)** — Tombol pill **`🚀 Astronot`** dan **`🧚 Fairy`** untuk berpindah instan antara *Dark Mode* futuristik dan *Light Mode* ceria.
+2. **Kartu Header & Maskot** — Menampilkan avatar kartun sesuai tema aktif, lencana mode (`FUTURISTIC SPACE HUD` / `ANIME FAIRY GARDEN`), judul **Daftar Tugas**, serta informasi jumlah tugas yang belum selesai dan petunjuk *ketuk lama untuk edit*.
+3. **Kolom Input & Tombol `Tambah`** — Area mengetik misi/tugas baru (`"Tulis misi baru..."` pada mode Astronot, `"Tulis tugas ajaib hari ini..."` pada mode Fairy) beserta tombol untuk menambahkannya ke daftar.
+4. **Menu Filter Tugas (`Semua`, `Belum selesai`, `Selesai`)** — Tiga tombol filter untuk menyaring daftar tugas yang sedang ditampilkan.
+5. **Tombol `Hapus yang selesai`** — Tombol cepat di bawah bar filter untuk membersihkan seluruh tugas bertanda selesai sekaligus setelah konfirmasi `Alert.alert`.
+6. **Daftar Tugas / Status Kosong** — Menampilkan daftar tugas interaktif atau kartu pesan ramah anak saat daftar masih kosong, berpadu dengan ilustrasi astronot atau peri di bagian latar belakang.
 
 ---
 
@@ -109,6 +133,9 @@ ToDoApp/
     ├── splash-icon.png          # Ikon splash screen
     ├── favicon.png              # Favicon web
     └── android-icon-*.png       # Aset adaptive icon Android
+docs/
+├── menu-astronot.jpg            # Tangkapan layar tampilan menu Dark Mode (Astronot)
+└── menu-fairy.jpg               # Tangkapan layar tampilan menu Light Mode (Fairy)
 ```
 
 ---
