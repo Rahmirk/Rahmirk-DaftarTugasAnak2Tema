@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "_tmp_todo",
-    "slug": "_tmp_todo",
+    "name": "ToDoApp",
+    "slug": "ToDoApp",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
